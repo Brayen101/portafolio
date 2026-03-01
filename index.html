@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Josue Rojas | Portafolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:linear-gradient(135deg,#000000,#062b1f);
+color:white;
+}
+
+section{
+padding:100px 10%;
+min-height:100vh;
+}
+
+h2{
+font-size:40px;
+color:#00ff88;
+margin-bottom:40px;
+}
+
+p{
+font-size:18px;
+line-height:1.8;
+color:#ccc;
+max-width:800px;
+}
+
+/* HERO */
+
+.hero{
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:50px;
+color:#00ff88;
+margin-bottom:20px;
+}
+
+.hero img{
+width:200px;
+height:200px;
+border-radius:50%;
+object-fit:cover;
+margin:20px 0;
+border:4px solid #00ff88;
+box-shadow:0 0 30px rgba(0,255,136,0.6);
+}
+
+.buttons{
+margin-top:40px;
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+
+.buttons a{
+padding:12px 25px;
+border:2px solid #00ff88;
+color:#00ff88;
+text-decoration:none;
+border-radius:30px;
+transition:0.4s;
+}
+
+.buttons a:hover{
+background:#00ff88;
+color:black;
+}
+
+/* Cards */
+
+.card{
+background:rgba(255,255,255,0.05);
+padding:30px;
+border-radius:15px;
+margin-bottom:30px;
+border:1px solid rgba(0,255,136,0.3);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px rgba(0,255,136,0.5);
+}
+
+/* Grid */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+/* Footer */
+
+footer{
+text-align:center;
+padding:40px;
+background:#000;
+color:#777;
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+<h1>Bienvenido al portafolio de Josue Brayen Rojas Vasquez</h1>
+
+<img src="foto.jpg" alt="Foto Josue">
+
+<div class="buttons">
+<a href="#perfil">Perfil Profesional</a>
+<a href="#tecnologias">Tecnologías y Herramientas</a>
+<a href="#proyectos">Proyectos Destacados</a>
+<a href="#contacto">Contacto</a>
+<a href="https://github.com/Brayen101" target="_blank">GitHub</a>
+</div>
+</section>
+
+<!-- PERFIL -->
+<section id="perfil">
+<h2>Perfil Profesional</h2>
+
+<p>
+Soy estudiante de séptimo semestre de Ingeniería en Sistemas en Vinto, Cochabamba. 
+Me caracterizo por ser una persona disciplinada, responsable y orientada a resultados. 
+Trabajo con compromiso y organización, manteniendo altos estándares de calidad en cada proyecto que desarrollo.
+</p>
+
+<br><br>
+
+<p>
+Poseo una mentalidad analítica, capacidad de adaptación y enfoque en soluciones estructuradas. 
+Me especializo principalmente en desarrollo backend, integración de APIs y diseño de bases de datos, 
+siempre buscando crear sistemas escalables, seguros y bien estructurados.
+</p>
+
+<br><br>
+
+<p>
+Valoro el aprendizaje continuo, el trabajo en equipo y la mejora constante. 
+Mi objetivo profesional es consolidarme como desarrollador backend y arquitecto de soluciones tecnológicas.
+</p>
+</section>
+
+<!-- TECNOLOGIAS -->
+<section id="tecnologias">
+<h2>Tecnologías y Herramientas</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Backend</h3>
+<br>
+<p>
+Python trabajando con Django para desarrollo web estructurado.
+Java para aplicaciones orientadas a objetos.
+JavaScript para lógica del lado del servidor y consumo de APIs.
+</p>
+</div>
+
+<div class="card">
+<h3>Frontend</h3>
+<br>
+<p>
+HTML5 y CSS3 para diseño moderno y responsivo.
+JavaScript para interacción dinámica y manipulación del DOM.
+</p>
+</div>
+
+<div class="card">
+<h3>Bases de Datos</h3>
+<br>
+<p>
+MySQL y PostgreSQL para bases de datos relacionales.
+MongoDB para bases de datos NoSQL.
+Diseño, normalización y optimización de consultas.
+</p>
+</div>
+
+<div class="card">
+<h3>Otras Herramientas</h3>
+<br>
+<p>
+Integración de APIs REST.
+Sistema de notificaciones.
+Control de versiones con Git y GitHub.
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- PROYECTOS -->
+<section id="proyectos">
+<h2>Proyectos Destacados</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Sistema de Gestión Académica Universitaria</h3>
+<br>
+<p>
+Plataforma desarrollada para la administración académica de una institución universitaria.
+Permite gestión de estudiantes, docentes, materias, calificaciones y reportes.
+Implementado con Django y MySQL bajo arquitectura estructurada.
+</p>
+</div>
+
+<div class="card">
+<h3>Gestor de Programación de Partidos de Fútbol</h3>
+<br>
+<p>
+Sistema web para organizar fechas, equipos, horarios y resultados de torneos de fútbol.
+Incluye notificaciones automáticas y consumo de APIs deportivas.
+Desarrollado con JavaScript y base de datos relacional.
+</p>
+</div>
+
+<div class="card">
+<h3>Sistema de Notificaciones Web</h3>
+<br>
+<p>
+Aplicación enfocada en envío de alertas en tiempo real dentro de plataformas web.
+Implementa eventos dinámicos y manejo estructurado de usuarios.
+Desarrollado como proyecto académico para reforzar backend y comunicación cliente-servidor.
+</p>
+</div>
+
+<div class="card">
+<h3>Aplicación CRUD Simple</h3>
+<br>
+<p>
+Proyecto básico de gestión de registros con operaciones Crear, Leer, Actualizar y Eliminar.
+Desarrollado para reforzar fundamentos de bases de datos y lógica backend.
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+<h2>Contacto</h2>
+
+<p><strong>Nombre:</strong> Josue Brayen Rojas Vasaquez</p>
+<br>
+<p><strong>Teléfono:</strong> +591 73790727</p>
+<br>
+<p><strong>Email:</strong> brayen.rojas.vasquez@gmail.com</p>
+<br>
+<p><strong>Ubicación:</strong> Vinto, Cochabamba - Bolivia</p>
+<br>
+<p><strong>GitHub:</strong> https://github.com/Brayen101</p>
+
+</section>
+
+<footer>
+© 2026 Josue Rojas - Portafolio Profesional
+</footer>
+
+</body>
+</html>
